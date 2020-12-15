@@ -1,1 +1,1 @@
-Solution to Previous Year question of FAANG & other Top companies can be ACcepted in any Programming Language. 
+Solution to Previous Year question of FAANG & other Top companies can be Accepted in any Programming Language. 
